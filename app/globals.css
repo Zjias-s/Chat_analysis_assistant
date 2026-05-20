@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 4%;
+  --foreground: 210 40% 96%;
+  --border: 217 33% 17%;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: hsl(var(--foreground));
+  background: #020617;
+}
+
+::selection { background: rgba(79, 70, 229, .35); }
+
+@keyframes caret { 50% { border-color: transparent; } }
+.typewriter { overflow: hidden; border-right: 2px solid #818cf8; animation: caret 1s steps(1) infinite; }

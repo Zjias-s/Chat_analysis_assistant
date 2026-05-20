@@ -1,0 +1,8 @@
+#!/bin/sh
+# 腾讯云 CloudBase HTTP 云函数启动入口
+# 注意：本文件必须使用 Unix LF 换行，并在部署前执行 chmod +x scf_bootstrap
+# CloudBase 会将请求转发到 9000 端口，这里启动 Next.js standalone 服务。
+
+export PORT=9000
+export HOSTNAME=0.0.0.0
+node .next/standalone/server.js
